@@ -1,4 +1,4 @@
-# Cyber Blade | Mostra Leads
+# Blade Cyber | Mostra Leads
 
 Aplicação web desenvolvida com Java e Spring Boot para divulgar os serviços de uma barbearia e receber solicitações de agendamento. As informações enviadas pelo formulário são armazenadas em um banco PostgreSQL e podem ser consultadas em um painel administrativo com filtro por período.
 

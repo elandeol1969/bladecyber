@@ -49,7 +49,7 @@ class PaginasTemplateTests {
     assertTrue(html.contains("action=\"/app/agendamento\""));
     assertTrue(html.contains("Faça seu agendamento"));
     assertTrue(html.contains("<strong>Segunda a Sábado</strong><br>08h às 22h - Atendimento com hora marcada"));
-    assertTrue(html.contains("Cyber Blade"));
+    assertTrue(html.contains("Blade Cyber"));
     assertFalse(html.contains("Navalha Urbana"));
     assertTrue(html.contains("© 2026 Todos os direitos reservados: Elias Oliveira"));
     assertEquals(2, html.split("src=\"/app/imagens/tesoura.svg\"", -1).length - 1);
@@ -60,7 +60,7 @@ class PaginasTemplateTests {
     String html = renderiza("success", contexto());
 
     assertTrue(html.contains("Solicitação recebida!"));
-    assertTrue(html.contains("Barbearia Cyber Blade."));
+    assertTrue(html.contains("Blade Cyber."));
     assertFalse(html.contains("Navalha Urbana"));
     assertTrue(html.contains("href=\"/app/\""));
   }
